@@ -1,0 +1,130 @@
+\documentclass{article}
+\usepackage{graphicx} % Required for inserting images
+
+\title{}
+\author{}
+\date{}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+
+\begin{document}
+
+\maketitle
+
+
+\setlength{\arrayrulewidth}{0.5pt}
+\vspace{0.5cm}
+\section*{Description of Recuperative Organic Rankine  \newline     Cycle:}
+
+The Recuperative-ORC primarily consists of a pump, evaporator, turbine, internal heat exchanger (recuperator), and condenser which are organized in a closed loop. The cycle uses an organic working fluid as an energy carrier to absorb and transfer heat.
+
+At first, the pressure of the working fluid is increased by the pump, and the temperature also increases slightly. The recuperator is situated between the turbine's outlet and the pump's outlet. Its main function is to capture a portion of the turbine's exhaust heat to preheat the pressurized liquid from the pump outlet before it enters the evaporator.
+
+The high-pressure liquid from the pump outlet then passes through the internal heat exchanger (recuperator), where it absorbs residual heat from the turbine exhaust vapor. This preheating step reduces the external heat requirement in the evaporator and enhances system efficiency.
+
+Next, the fluid enters the evaporator, where it absorbs heat from an external source and vaporizes into high-temperature and high-pressure vapor. This vapor then flows to the turbine, where it expands, producing mechanical work that can be converted into electricity through a generator.
+
+After expansion, the low-pressure exhaust vapor passes through the internal heat exchanger again, where it transfers part of its remaining heat to the working fluid coming from the pump. The partially cooled vapor then enters the condenser, where it condenses back into a liquid. Finally, the condensed liquid returns to the pump again, completing the cycle.
+
+Overall, the Recuperative-ORC efficiently utilizes internal heat recovery to reduce heat loss, lower evaporator and condenser load, and improve the thermal efficiency of the Rankine cycle.
+\newpage
+
+
+\textbf{Mathematical Model of Recuperative Rankine Cycle}\\
+
+\begin{center}
+\textbf{For pump: }\\
+\begin{tabular}{|p{0.48\textwidth}|p{0.48\textwidth}|}
+\hline
+
+\textbf{MBE:} & $\dot{m}_1 = \dot{m}_2$ \\
+\textbf{EBE:} & $\dot{m}_1 h_1 + \dot{W}_{pump} = \dot{m}_2 h_2$ \\
+\textbf{EnBE:} & $\dot{m}_1 s_1 + \dot{S}_{gen,pump} = \dot{m}_2 s_2$ \\
+\textbf{ExBE:} & $\dot{m}_1 e_1 + \dot{W}_{pump} = \dot{m}_2 e_2 + \dot{E}_{dest,pump}$ \\
+\hline
+\end{tabular}
+\end{center}
+\vspace{0.5cm}
+
+\begin{center}
+\textbf{For Evaporator: }\\
+\begin{tabular}{|p{0.48\textwidth}|p{0.48\textwidth}|}
+\hline
+
+\textbf{MBE:} & $\dot{m}_{2a} = \dot{m}_3$ \\
+\textbf{EBE:} & $\dot{m}_{2a} h_{2a} + \dot{Q}_{evap} = \dot{m}_3 h_3$ \\
+\textbf{EnBE:} & $\dot{m}_{2a} s_{2a} + \frac{\dot{Q}_{evap}}{T_{source}} + \dot{S}_{gen,evap} = \dot{m}_3 s_3$  \\
+\textbf{ExBE:} & $\dot{m}_{2a} e_{2a}+\dot{Q}_{evap}\left(1-\frac{T_0}{T_{source}}\right)=\dot{m}_3 e_3 + \dot{E}_{dest,evap}$ \\
+\hline
+\end{tabular}
+\end{center}
+
+\vspace{0.5cm}
+
+\begin{center}
+\textbf{For Turbine: }\\
+\begin{tabular}{|p{0.48\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{MBE:} & $\dot{m}_3 = \dot{m}_4$ \\
+\textbf{EBE:} & $\dot{m}_3 h_3 = \dot{m}_4 h_4 + \dot{W}_{turb}$ \\
+\textbf{EnBE:} & $\dot{m}_3 s_3 + \dot{S}_{gen,turb} = \dot{m}_4 s_4$ \\
+\textbf{ExBE:} & $\dot{m}_3 e_3 = \dot{m}_4 e_4 + \dot{W}_{turb} + \dot{E}_{dest,turb}$ \\
+\hline
+\end{tabular}
+\end{center}
+
+\vspace{0.5cm}
+
+\begin{center}
+\textbf{For Condenser: }\\
+\begin{tabular}{|p{0.48\textwidth}|}
+\hline
+\textbf{MBE:} \hspace{1em} $\dot{m}_{4a} = \dot{m}_1$ \\[6pt]
+\textbf{EBE:} \hspace{1em} $\dot{m}_{4a} h_{4a} = \dot{m}_1 h_1 + \dot{Q}_{cond}$ \\[6pt]
+\textbf{EnBE:} \hspace{1em} $\dot{m}_{4a} s_{4a} + \dot{S}_{gen,cond} = \dot{m}_1 s_1 + \frac{\dot{Q}_{cond}}{T_{sink}}$ \\[6pt]
+\textbf{ExBE:} \hspace{1em} $\dot{m}_{4a} e_{4a} = \dot{m}_1 e_1 + \dot{Q}_{cond} \left( 1 - \frac{T_0}{T_{sink}} \right) + \dot{E}_{dest,cond}$ \\[4pt]
+\hline
+\end{tabular}
+\end{center}
+
+\vspace{0.5cm}
+
+\begin{center}
+\textbf{For Internal Heat Exchanger: }\\
+\begin{tabular}{|p{0.96\textwidth}|}
+\hline
+\textbf{MBE:} \hspace{1em} $\dot{m}_2 + \dot{m}_4 = \dot{m}_{2a} + \dot{m}_{4a}$ \\[6pt]
+\textbf{EBE:} \hspace{1em} $\dot{m}_2 h_2 + \dot{m}_4 h_4 = \dot{m}_{2a} h_{2a} + \dot{m}_{4a} h_{4a}$ \\[6pt]
+\textbf{EnBE:} \hspace{1em} $\dot{m}_2 s_2 + \dot{m}_4 s_4 + \dot{S}_{gen,recup} = \dot{m}_{2a} s_{2a} + \dot{m}_{4a} s_{4a}$ \\[6pt]
+\textbf{ExBE:} \hspace{1em} $\dot{m}_2 e_2 + \dot{m}_4 e_4 = \dot{m}_{2a} e_{2a} + \dot{m}_{4a} e_{4a} + \dot{E}_{dest,recup}$ \\[4pt]
+\hline
+\end{tabular}
+\end{center}
+
+\vspace{0.5cm}
+
+\begin{center}
+\textbf{For Overall System: }\\
+\begin{tabular}{|p{0.96\textwidth}|}
+\hline
+\textbf{Net Work:} \hspace{1em} $\dot{W}_{net} = \dot{W}_{turb} - \dot{W}_{pump}$ \\[6pt]
+\textbf{Total Entropy Generation:} \hspace{1em}
+$\dot{S}_{gen,total} = \dot{S}_{gen,pump} + \dot{S}_{gen,recup} + \dot{S}_{gen,evap} + \dot{S}_{gen,turb} + \dot{S}_{gen,cond}$ \\[6pt]
+\textbf{Total Exergy Destruction:} \hspace{1em}
+$\dot{E}_{dest,total} = \dot{E}_{dest,pump} + \dot{E}_{dest,recup} + \dot{E}_{dest,evap} + \dot{E}_{dest,turb} + \dot{E}_{dest,cond}$ \\[6pt]
+\textbf{Thermal Efficiency:} \hspace{1em}
+$\eta_{th} = \frac{\dot{W}_{net}}{\dot{Q}_{evap}}$ \\[6pt]
+\textbf{Exergetic Efficiency:} \hspace{1em}
+$\eta_{ex} = \frac{\dot{W}_{net}}{\dot{Q}_{evap}\left(1 - \frac{T_0}{T_{source}}\right)}$ \\[4pt]
+\hline
+\end{tabular}
+\end{center}
+\newpage
+\section*{Problem Statement}
+
+A recuperative Rankine cycle using water as the working fluid operates between a boiler pressure of 8~MPa and a condenser pressure of 10~kPa. Steam enters the turbine at 480\textdegree C with a mass flow rate of 1.2~kg/s and expands isentropically through a turbine of 85\% efficiency. The condensate leaves the condenser at 40\textdegree C and is pumped back to the boiler by a pump with 85\% efficiency. A regenerative heat exchanger (recuperator) with an effectiveness of 0.75 is installed to preheat the feedwater before it enters the boiler by recovering heat from the turbine exhaust before it enters the condenser. Neglecting pressure losses and kinetic or potential energy changes, determine the specific enthalpies at all state points, the pump work input, turbine work output, and the heat transfer in the boiler, condenser, and recuperator.
+
+\end{document}
+
+
+\end{document}
