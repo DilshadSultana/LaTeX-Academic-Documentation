@@ -26,7 +26,7 @@ LaTeX-Academic-Documentation/
 An academic report draft describing an Arduino-based fire alarm concept integrating an MQ-2 smoke/gas sensor, a temperature sensor, a 16×2 LCD, a buzzer, and an LED. The source is retained as originally exported. The Introduction is empty and LaTeX commands are incorrectly placed inside a table, so the document requires repair before it can compile reliably.
 
 ### 02 — Thermodynamic Results and Graphs
-A LaTeX results document containing state-point properties, work and heat-transfer tables, overall cycle results, and T–s/P–v diagrams for a recuperative Rankine-cycle analysis. The source references four image assets from the original Overleaf export. Those image files are not yet included in this initial source-only upload; add them to this folder before compiling.
+A LaTeX results document containing state-point properties, work and heat-transfer tables, overall cycle results, and T–s/P–v diagrams for a recuperative Rankine-cycle analysis. The source references two image assets, `image 3.png` and `image 4.png`, from the original Overleaf export. Those image files are not yet included in this initial source-only upload; add them to this folder before compiling.
 
 The source reports an exergy efficiency of 109.1874%, total entropy generation of −0.457744 kW/K, and recuperator entropy generation of −1.872944 kW/K. These values are reproduced as reported, **not endorsed as physically valid**; they require independent thermodynamic verification.
 
