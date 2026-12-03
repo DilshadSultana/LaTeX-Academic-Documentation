@@ -1,0 +1,89 @@
+\documentclass{article}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{caption}
+\usepackage{float}
+
+\begin{document}
+
+\section*{Result}
+
+
+\begin{table}[H]
+\centering
+\caption{State-Point Properties}
+\small
+\begin{tabular}{lccccc}
+\toprule
+State & $P$ (kPa) & $T$ (^\circ C) & $h$ (kJ/kg) & $s$ (kJ/kg\cdot K) & $x$ \\
+\midrule
+1  & 10      & 40.000   & 167.535  & 0.5724  & -1.000 \\
+2  & 8000    & 40.579   & 177.009  & 0.5770  & -1.000 \\
+2a & 8000    & 295.008  & 1765.826 & 3.9975  & ---    \\
+3  & 8000    & 480.000  & 3349.645 & 6.6613 & -1.000 \\
+4  & 10      & 45.806   & 2295.431 & 7.2445  & ---    \\
+4a & 10      & 45.806   & 706.615  & 2.2632  & ---    \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+
+\begin{table}[H]
+\centering
+\caption{Work and Heat-Transfer Values}
+\small
+\begin{tabular}{lc}
+\toprule
+Quantity & Value (kW) \\
+\midrule
+Pump work input, $W_p$          & 11.369 \\
+Turbine work output, $W_t$      & 1265.057 \\
+Net work output, $W_{net}$      & 1253.688 \\
+Boiler heat input, $Q_{ev}$     & 1900.584 \\
+Condenser heat rejection, $Q_{con}$ & 646.895 \\
+Recuperator heat transfer, $Q_{rec}$ & 1906.579 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ===============================================================
+% TABLE 3 — OVERALL CYCLE RESULTS
+% ===============================================================
+\begin{table}[H]
+\centering
+\caption{Overall Cycle Results}
+\small
+\begin{tabular}{lc}
+\toprule
+Quantity & Value \\
+\midrule
+Mass flow rate, $m$ (kg/s) & 1.200 \\
+Thermal efficiency, $\eta_{th}$ (\%) & 65.9633 \\
+Exergy efficiency, $\eta_{ex}$ (\%) & 109.1874 \\
+Total entropy generation (kW/K) & -0.457744 \\
+Pump entropy generation, $S_p$ (kW/K) & 0.005491 \\
+Turbine entropy generation, $S_{turb}$ (kW/K) & 0.699925 \\
+Evaporator entropy generation, $S_{ev}$ (kW/K) & 0.673020 \\
+Condenser entropy generation, $S_{con}$ (kW/K) & 0.036764 \\
+Recuperator entropy generation, $S_{rec}$ (kW/K) & -1.872944 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\newpage
+\section*{Graph}
+\begin{figure} [H]
+    \centering
+    \includegraphics[width=0.75\linewidth]{image 3.png}
+    \caption{ T-s diagram}
+    \label{fig:placeholder}
+\end{figure}
+\begin{figure} [H]
+    \centering
+    \includegraphics[width=0.75\linewidth]{image 4.png}
+    \caption{ P-V diagram }
+    \label{fig:placeholder}
+\end{figure}
+\end{document}
