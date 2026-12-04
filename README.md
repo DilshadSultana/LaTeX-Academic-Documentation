@@ -1,56 +1,50 @@
 # LaTeX Academic Documentation
 
-A curated collection of selected academic and engineering documents prepared using LaTeX and Overleaf. This repository demonstrates practical document preparation, mathematical typesetting, technical tables, equations, and the integration of figures into engineering reports.
+Selected academic and engineering documents prepared with LaTeX. Each project includes its source code. The compiled document outputs are intended to be viewed alongside the source.
 
-These materials are coursework and academic exercises. They are **not presented as peer-reviewed publications or independently validated research**.
+## Academic Reports
 
-## Repository structure
+**Fire Alarm System** — A report on an Arduino-based fire alarm system using heat and smoke sensors.
 
-```text
-LaTeX-Academic-Documentation/
-├── README.md
-├── 01_Academic_Reports/
-│   └── Project_01_Fire_Alarm_System/
-├── 02_Engineering_Documents/
-│   └── Project_02_Thermodynamic_Results/
-├── 03_Mathematical_Typesetting/
-│   └── Project_03_Recuperative_Rankine_Cycle/
-├── 04_Templates/
-├── LICENSE
-└── .gitignore
-```
+## Engineering Documents
 
-## Projects
+**Thermodynamic Results** — Tables of state-point properties, work and heat-transfer values, and overall cycle results, with T-s and P-v diagrams referenced by the source.
 
-### 01 — Fire Alarm System Technical Report
-An academic report draft describing an Arduino-based fire alarm concept integrating an MQ-2 smoke/gas sensor, a temperature sensor, a 16×2 LCD, a buzzer, and an LED. The source is retained as originally exported. The Introduction is empty and LaTeX commands are incorrectly placed inside a table, so the document requires repair before it can compile reliably.
+## Mathematical Typesetting
 
-### 02 — Thermodynamic Results and Graphs
-A LaTeX results document containing state-point properties, work and heat-transfer tables, overall cycle results, and T–s/P–v diagrams for a recuperative Rankine-cycle analysis. The source references two image assets, `image 3.png` and `image 4.png`, from the original Overleaf export. Those image files are not yet included in this initial source-only upload; add them to this folder before compiling.
+**Recuperative Rankine Cycle** — Description of the cycle, component and overall mass/energy/entropy/exergy balances, and the problem statement. The folder also includes selected Python calculation outputs only; the full Python lab report is not included.
 
-The source reports an exergy efficiency of 109.1874%, total entropy generation of −0.457744 kW/K, and recuperator entropy generation of −1.872944 kW/K. These values are reproduced as reported, **not endorsed as physically valid**; they require independent thermodynamic verification.
+### Selected Python calculation output
 
-### 03 — Recuperative Rankine Cycle Mathematical Model
-A LaTeX document presenting mass, energy, entropy, and exergy balance equations for the pump, evaporator, turbine, condenser, recuperator, and overall system. The source is preserved from the Overleaf export. It contains a duplicated document-ending command and requires a compile check.
+**State-point properties**
 
-## Skills represented
+| State | Pressure (kPa) | Temperature (°C) | Enthalpy (kJ/kg) | Entropy (kJ/kg·K) |
+|---|---:|---:|---:|---:|
+| 1 | 10 | 40.000 | 167.535 | 0.5724 |
+| 2 | 8000 | 40.579 | 177.009 | 0.5770 |
+| 2a | 8000 | 295.008 | 1765.826 | 3.9975 |
+| 3 | 8000 | 480.000 | 3349.645 | 6.6613 |
+| 4 | 10 | 45.806 | 2295.431 | 7.2445 |
+| 4a | 10 | 45.806 | 706.615 | 2.2632 |
 
-- LaTeX document structure and sectioning
-- Mathematical typesetting and engineering notation
-- Technical tables and tabular formatting
-- Figure insertion, captions, and labels
-- Scientific units, symbols, and equation formatting
+**Work and heat-transfer values**
 
-## Source, figures, and attribution
+| Quantity | Value (kW) |
+|---|---:|
+| Pump work input | 11.369 |
+| Turbine work output | 1265.057 |
+| Net work output | 1253.688 |
+| Boiler heat input | 1900.584 |
+| Condenser heat rejection | 646.895 |
+| Recuperator heat transfer | 1906.579 |
 
-The LaTeX source files are preserved from the supplied Overleaf exports. Some figures in the original thermodynamic project were obtained or adapted from external sources. Their provenance and reuse permissions have not yet been fully established. Before public redistribution, verify the original sources and licenses, and provide attribution where required or replace assets that cannot be shared.
+**Overall cycle results**
 
-No claim is made that externally sourced figures were created using LaTeX.
+| Quantity | Value |
+|---|---:|
+| Thermal efficiency | 65.9633% |
+| Exergy efficiency | 109.1874% |
+| Total entropy generation | −0.457744 kW/K |
+| Recuperator entropy generation | −1.872944 kW/K |
 
-## Compilation
-
-Open each project folder in Overleaf or compile its `main.tex` using a LaTeX distribution. The Fire Alarm report and Recuperative Rankine mathematical model currently contain source issues. The Thermodynamic Results document also needs its referenced image files restored.
-
-## Scope and limitations
-
-This repository documents selected learning and coursework artifacts and demonstrates LaTeX usage. Original calculations and technical claims have not been silently corrected. Known limitations are disclosed in the relevant project README files.
+The Python values above are reproduced from the submitted calculation output and have not been independently validated. In particular, exergy efficiency above 100% and negative total/recuperator entropy generation require technical verification.
