@@ -1,50 +1,17 @@
 # LaTeX Academic Documentation
 
-Selected academic and engineering documents prepared with LaTeX. Each project includes its source code. The compiled document outputs are intended to be viewed alongside the source.
+A collection of selected coursework and technical documents prepared using LaTeX.
 
-## Academic Reports
+## Documents
 
-**Fire Alarm System** — A report on an Arduino-based fire alarm system using heat and smoke sensors.
+| Category | Document | What it contains |
+|---|---|---|
+| Academic Reports | [Fire Alarm System](Academic%20Reports/Fire%20Alarm%20System/) | Report source for an Arduino-based heat and smoke alarm |
+| Engineering Documents | [Thermodynamic Results](Engineering%20Documents/Thermodynamic%20Results/) | Thermodynamic result tables and referenced cycle diagrams |
+| Mathematical Typesetting | [Recuperative Rankine Cycle](Mathematical%20Typesetting/Recuperative%20Rankine%20Cycle/) | Cycle description, component balances, and overall equations |
 
-## Engineering Documents
+## Viewing the work
 
-**Thermodynamic Results** — Tables of state-point properties, work and heat-transfer values, and overall cycle results, with T-s and P-v diagrams referenced by the source.
+Each document folder contains a short description and its LaTeX source. Result tables are presented in the relevant project page where available.
 
-## Mathematical Typesetting
-
-**Recuperative Rankine Cycle** — Description of the cycle, component and overall mass/energy/entropy/exergy balances, and the problem statement. The folder also includes selected Python calculation outputs only; the full Python lab report is not included.
-
-### Selected Python calculation output
-
-**State-point properties**
-
-| State | Pressure (kPa) | Temperature (°C) | Enthalpy (kJ/kg) | Entropy (kJ/kg·K) |
-|---|---:|---:|---:|---:|
-| 1 | 10 | 40.000 | 167.535 | 0.5724 |
-| 2 | 8000 | 40.579 | 177.009 | 0.5770 |
-| 2a | 8000 | 295.008 | 1765.826 | 3.9975 |
-| 3 | 8000 | 480.000 | 3349.645 | 6.6613 |
-| 4 | 10 | 45.806 | 2295.431 | 7.2445 |
-| 4a | 10 | 45.806 | 706.615 | 2.2632 |
-
-**Work and heat-transfer values**
-
-| Quantity | Value (kW) |
-|---|---:|
-| Pump work input | 11.369 |
-| Turbine work output | 1265.057 |
-| Net work output | 1253.688 |
-| Boiler heat input | 1900.584 |
-| Condenser heat rejection | 646.895 |
-| Recuperator heat transfer | 1906.579 |
-
-**Overall cycle results**
-
-| Quantity | Value |
-|---|---:|
-| Thermal efficiency | 65.9633% |
-| Exergy efficiency | 109.1874% |
-| Total entropy generation | −0.457744 kW/K |
-| Recuperator entropy generation | −1.872944 kW/K |
-
-The Python values above are reproduced from the submitted calculation output and have not been independently validated. In particular, exergy efficiency above 100% and negative total/recuperator entropy generation require technical verification.
+Compiled PDF files and original diagram assets are not currently included. They will be added when the corresponding output files are available. The numerical results are reproduced from the submitted coursework and have not been independently validated.
