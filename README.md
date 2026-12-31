@@ -14,4 +14,4 @@ A collection of selected coursework and technical documents prepared using LaTeX
 
 Each document folder contains a short description and its LaTeX source. Result tables are presented in the relevant project page where available.
 
-Compiled PDF files and original diagram assets are not currently included. They will be added when the corresponding output files are available. The numerical results are reproduced from the submitted coursework and have not been independently validated.
+Compiled PDF files and original diagram assets are not currently included. They will be added when the corresponding output files are available. The numerical results are reproduced from the submitted coursework and have not been independently validated. The Rankine-cycle source description has been aligned with the water working fluid stated in the problem.
