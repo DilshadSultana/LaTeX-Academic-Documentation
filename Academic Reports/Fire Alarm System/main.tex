@@ -1,39 +1,56 @@
 \documentclass{article}
-\usepackage{graphicx} % Required for inserting images
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
 
-\title{Fire Alarm System Integrated with Heat and Smoke Sensors (with LCD Display)}
+\title{Fire Alarm System Integrated with Heat and Smoke Sensors}
+\author{Dilshad Sultana}
+\date{}
 
 \begin{document}
 
 \maketitle
+
 \section{Objectives}
-1. To design and simulate a fire alarm system using an Arduino that detects heat and smoke
-\newline
-2. To displays real-time sensor readings (temperature and gas index) on an LCD screen.
+\begin{enumerate}
+    \item To design and simulate an Arduino-based fire alarm system using smoke/gas and temperature sensing.
+    \item To display sensor readings and system status on a 16$\times$2 LCD.
+\end{enumerate}
 
 \section{Introduction}
+This coursework document describes an educational Arduino-based fire alarm concept. The proposed circuit combines an MQ-2 gas/smoke sensor, an analog temperature sensor, an LCD, an LED and a buzzer. The sensor readings are used to demonstrate basic monitoring and alert logic in a simulated circuit.
 
 \section{Components Required}
-% Requires: \usepackage{booktabs}
-\begin{table}[h]
+\begin{table}[htbp]
     \centering
-    \begin{tabular}{|l|l|l|}
+    \begin{tabular}{|l|c|p{0.48\textwidth}|}
         \hline
-        \textbf{Component} & \textbf{Quantity} & \textbf{Description} \\ \hline
-        Arduino Uno & 1 & Microcontroller board \\ \hline
-        MQ-2 Gas Sensor & 1 & Detects smoke and gas concentration \\ \hline
-        LM35 or Analog Temp Sensor & 1 & Detects ambient temperature \\ \hline
-        16x2 LCD Display & 1 & Shows real-time sensor readings \\ \hline
-       \usepackage{graphicx} % Required for inserting images
-\usepackage[utf8]{inputenc}
-\usepackage{textcomp}
-        Breadboard \& Jumper Wires & - & For connections \\ \hline
-        Buzzer & 1 & Audible alert \\ \hline
-        LED (Red) & 1 & Visual indicator \\ \hline
+        \textbf{Component} & \textbf{Quantity} & \textbf{Description} \\
+        \hline
+        Arduino Uno & 1 & Microcontroller board \\
+        \hline
+        MQ-2 gas sensor & 1 & Provides an analog response to smoke and selected gases \\
+        \hline
+        Analog temperature sensor & 1 & Provides an analog temperature-related signal; confirm the exact sensor model \\
+        \hline
+        16$\times$2 LCD display & 1 & Displays sensor readings and system status \\
+        \hline
+        10 k$\Omega$ potentiometer & 1 & Adjusts LCD contrast \\
+        \hline
+        Red LED & 1 & Visual alert indicator \\
+        \hline
+        Buzzer & 1 & Audible alert indicator \\
+        \hline
+        Breadboard and jumper wires & -- & Circuit connections \\
+        \hline
     \end{tabular}
-    \caption{Components used in Fire Alarm System}
+    \caption{Components listed for the educational fire alarm circuit.}
     \label{tab:components}
 \end{table}
 
+\section{Scope Note}
+The MQ-2 output is an analog sensor reading and is not a calibrated gas concentration. The exact temperature-sensor model and its conversion equation must be confirmed against the component used in the simulation. This coursework prototype is not a certified fire detection system.
 
 \end{document}
