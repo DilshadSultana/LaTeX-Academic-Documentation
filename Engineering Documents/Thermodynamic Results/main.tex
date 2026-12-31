@@ -1,65 +1,66 @@
 \documentclass{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
 \usepackage{graphicx}
 \usepackage{booktabs}
 \usepackage{array}
-\usepackage{caption}
 \usepackage{float}
 
+\title{Thermodynamic Results for a Recuperative Rankine Cycle}
+\author{Dilshad Sultana}
+\date{}
+
 \begin{document}
+\maketitle
 
-\section*{Result}
-
-
+\section*{State-Point Properties}
 \begin{table}[H]
 \centering
-\caption{State-Point Properties}
+\caption{State-point properties transcribed from the submitted coursework.}
 \small
 \begin{tabular}{lccccc}
 \toprule
-State & $P$ (kPa) & $T$ (^\circ C) & $h$ (kJ/kg) & $s$ (kJ/kg\cdot K) & $x$ \\
+State & $P$ (kPa) & $T$ ($^\circ$C) & $h$ (kJ/kg) & $s$ (kJ/(kg\,K)) & $x$ \\
 \midrule
 1  & 10      & 40.000   & 167.535  & 0.5724  & -1.000 \\
 2  & 8000    & 40.579   & 177.009  & 0.5770  & -1.000 \\
 2a & 8000    & 295.008  & 1765.826 & 3.9975  & ---    \\
-3  & 8000    & 480.000  & 3349.645 & 6.6613 & -1.000 \\
+3  & 8000    & 480.000  & 3349.645 & 6.6613  & -1.000 \\
 4  & 10      & 45.806   & 2295.431 & 7.2445  & ---    \\
 4a & 10      & 45.806   & 706.615  & 2.2632  & ---    \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-
-
+\section*{Work and Heat Transfer}
 \begin{table}[H]
 \centering
-\caption{Work and Heat-Transfer Values}
+\caption{Work and heat-transfer values transcribed from the submitted coursework.}
 \small
 \begin{tabular}{lc}
 \toprule
 Quantity & Value (kW) \\
 \midrule
-Pump work input, $W_p$          & 11.369 \\
-Turbine work output, $W_t$      & 1265.057 \\
-Net work output, $W_{net}$      & 1253.688 \\
-Boiler heat input, $Q_{ev}$     & 1900.584 \\
+Pump work input, $W_p$ & 11.369 \\
+Turbine work output, $W_t$ & 1265.057 \\
+Net work output, $W_{net}$ & 1253.688 \\
+Boiler heat input, $Q_{boiler}$ & 1900.584 \\
 Condenser heat rejection, $Q_{con}$ & 646.895 \\
 Recuperator heat transfer, $Q_{rec}$ & 1906.579 \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-% ===============================================================
-% TABLE 3 — OVERALL CYCLE RESULTS
-% ===============================================================
+\section*{Overall Cycle Results}
 \begin{table}[H]
 \centering
-\caption{Overall Cycle Results}
+\caption{Overall cycle results as reported in the original coursework.}
 \small
 \begin{tabular}{lc}
 \toprule
 Quantity & Value \\
 \midrule
-Mass flow rate, $m$ (kg/s) & 1.200 \\
+Mass flow rate, $\dot{m}$ (kg/s) & 1.200 \\
 Thermal efficiency, $\eta_{th}$ (\%) & 65.9633 \\
 Exergy efficiency, $\eta_{ex}$ (\%) & 109.1874 \\
 Total entropy generation (kW/K) & -0.457744 \\
@@ -72,18 +73,32 @@ Recuperator entropy generation, $S_{rec}$ (kW/K) & -1.872944 \\
 \end{tabular}
 \end{table}
 
-\newpage
-\section*{Graph}
-\begin{figure} [H]
-    \centering
-    \includegraphics[width=0.75\linewidth]{image 3.png}
-    \caption{ T-s diagram}
-    \label{fig:placeholder}
+\noindent\textbf{Technical status.}
+The values above are preserved as transcribed; they have not been recalculated or validated. The reported exergy efficiency above 100\% and negative total and recuperator entropy generation are thermodynamic consistency warnings. They must not be interpreted as physically validated cycle performance.
+
+\section*{Diagrams}
+The original diagram files were not present in this repository at the time of this revision. The conditional placeholders below allow the document to compile while making the missing assets explicit. Add the original figures as \texttt{image 3.png} and \texttt{image 4.png} to this directory to display them.
+
+\begin{figure}[H]
+\centering
+\IfFileExists{image 3.png}{
+  \includegraphics[width=0.75\linewidth]{image 3.png}
+}{
+  \fbox{\parbox[c][45mm][c]{0.75\linewidth}{\centering Original T--s diagram not included in this repository.}}
+}
+\caption{Temperature--entropy diagram (original figure asset not supplied).}
+\label{fig:ts}
 \end{figure}
-\begin{figure} [H]
-    \centering
-    \includegraphics[width=0.75\linewidth]{image 4.png}
-    \caption{ P-V diagram }
-    \label{fig:placeholder}
+
+\begin{figure}[H]
+\centering
+\IfFileExists{image 4.png}{
+  \includegraphics[width=0.75\linewidth]{image 4.png}
+}{
+  \fbox{\parbox[c][45mm][c]{0.75\linewidth}{\centering Original P--v diagram not included in this repository.}}
+}
+\caption{Pressure--specific-volume diagram (original figure asset not supplied).}
+\label{fig:pv}
 \end{figure}
+
 \end{document}
