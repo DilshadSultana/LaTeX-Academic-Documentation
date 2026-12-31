@@ -10,4 +10,4 @@ A coursework report describing an Arduino-based fire alarm concept using an MQ-2
 
 ## Output
 
-The compiled PDF and any circuit/simulation figures are not included yet. The source also needs a formatting review before it is treated as a final, compilable document.
+The compiled PDF and any circuit/simulation figures are not included yet. The source preamble and table structure have been repaired. The file still requires a local LaTeX compilation check and a review of the final report content before it is treated as complete.
