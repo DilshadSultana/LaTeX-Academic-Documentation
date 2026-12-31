@@ -1,6 +1,6 @@
 # Recuperative Rankine Cycle
 
-LaTeX coursework document describing a recuperative Rankine cycle and setting out its component and overall mass, energy, entropy, and exergy balances.
+LaTeX coursework document describing a recuperative Rankine cycle and setting out its component and overall mass, energy, entropy, and exergy balances. The problem statement specifies water as the working fluid; the earlier Organic Rankine Cycle wording was incorrect and has been removed from the source.
 
 ## Selected Python calculation output
 
