@@ -1,0 +1,43 @@
+name: Compile LaTeX coursework documents
+
+on:
+  push:
+    paths:
+      - "**/*.tex"
+      - ".github/workflows/latex-build.yml"
+  pull_request:
+    paths:
+      - "**/*.tex"
+      - ".github/workflows/latex-build.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Install LaTeX
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y latexmk texlive-latex-extra
+
+      - name: Compile all coursework documents
+        shell: bash
+        run: |
+          set -euo pipefail
+          for directory in \
+            "Academic Reports/Fire Alarm System" \
+            "Engineering Documents/Thermodynamic Results" \
+            "Mathematical Typesetting/Recuperative Rankine Cycle"
+          do
+            echo "Compiling: $directory/main.tex"
+            (
+              cd "$directory"
+              latexmk -pdf -interaction=nonstopmode -halt-on-error main.tex
+            )
+          done
